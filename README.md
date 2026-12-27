@@ -1,4 +1,4 @@
-# Generative model for multiple-purpose inverse design and forward prediction of disordered waveguides in linear and nonlinear regimes 
+# type4d
 
 ## Partial was published at the conference, but the main paper is still being drafted. if you like our work, please reference us.
 
@@ -50,9 +50,9 @@ Our work considered more randomness in order to extend the overall degree of fre
 Examples to support our findings
 
 
-![image](https://github.com/ZooBeasts/cWGAN-GP_Inverse_Design_Disordered_Waveguide_Nanophotonics/assets/75404784/3d03afa0-688e-4e80-9d87-1de590dde429)
+![image](https://github.com/ZooBeasts/type4d/assets/75404784/3d03afa0-688e-4e80-9d87-1de590dde429)
 
-![image](https://github.com/ZooBeasts/cWGAN-GP_Inverse_Design_Disordered_Waveguide_Nanophotonics/assets/75404784/c79a1555-5eed-4a83-8bc4-aa59d7278800)
+![image](https://github.com/ZooBeasts/type4d/assets/75404784/c79a1555-5eed-4a83-8bc4-aa59d7278800)
 
 
 
@@ -60,7 +60,7 @@ Examples to support our findings
 ### Input: Geometries ( from GAN or FDTD )
 ### Output: Transmission Spectra (reference and nonlinear)
 
-![forward-p](https://github.com/ZooBeasts/cWGAN-GP_Inverse_Design_Disordered_Waveguide_Nanophotonics/assets/75404784/af84b8fb-141d-40f2-9a6c-c942d43dccdb)
+![forward-p](https://github.com/ZooBeasts/type4d/assets/75404784/af84b8fb-141d-40f2-9a6c-c942d43dccdb)
 
 
 The model prediction is measured with MSE, and the acceptable error is within 10%. Due to CNN kernel scanning ability for random, sparse type doesn't perform well.
